@@ -16,6 +16,9 @@ A modular PyBullet simulation of a Franka Panda robot performing vision-guided p
 - **Grasp Pipeline** — Approach → Descend → Grasp → Lift sequence
 
 ---
+## GIF 
+![alt text](pick.gif)
+
 
 ## Project Structure
 
